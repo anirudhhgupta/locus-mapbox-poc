@@ -3,6 +3,7 @@ import mapboxgl from 'mapbox-gl';
 import MapboxGeocoder from '@mapbox/mapbox-gl-geocoder';
 import 'mapbox-gl/dist/mapbox-gl.css';
 import '@mapbox/mapbox-gl-geocoder/dist/mapbox-gl-geocoder.css';
+import { Analytics } from '@vercel/analytics/react';
 
 // Remove workerClass to avoid webpack issues with Create React App
 import { mumbaiProperties, marketAnalytics } from './data/sampleProperties';
@@ -1035,6 +1036,7 @@ function App() {
         <div ref={mapContainer} style={{ width: '100%', height: '100%' }} />
       </div>
       <DebugInfo />
+      <Analytics />
     </div>
   );
 }
